@@ -1,22 +1,5 @@
 
 | NumPy | Numerical computations |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| Jupyter Notebook | Interactive data analysis |
-| Excel | Dataset handling |
-| Git & GitHub | Version control |
-
-## 📂 Project Structure
-
-```text
-Indian-Job-Market-analysis/
-│
-├── Indian Job Markect dataset.csv
-│
-├── Indian_Job_Markect_dataset.ipynb
-│
-├── indian_Job_Markect.ipynb
-│
 ├── jobs_data (1).xlsx
 │
 └── README.md
