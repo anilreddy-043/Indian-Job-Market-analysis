@@ -1,19 +1,4 @@
-# 🇮🇳 Indian Job Market Analysis
 
-### 📊 Exploratory Data Analysis | Python | Pandas | NumPy | Data Visualization
-
-## 📌 Project Overview
-- Identify patterns and relationships within the dataset.
-- Use statistical analysis to understand the data.
-- Create meaningful visualizations to communicate insights.
-- Develop practical data analytics skills using Python.
-
-## 🛠️ Technologies & Tools Used
-
-| Technology | Purpose |
-|---|---|
-| Python | Programming language |
-| Pandas | Data manipulation and analysis |
 | NumPy | Numerical computations |
 | Matplotlib | Data visualization |
 | Seaborn | Statistical visualization |
