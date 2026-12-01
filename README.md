@@ -1,5 +1,5 @@
 
-# 🇮🇳 Indian Job Market Analysis
+# Indian Job Market Analysis
 
 ## 📊 Project Overview
 
