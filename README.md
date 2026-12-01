@@ -3,18 +3,6 @@
 ### 📊 Exploratory Data Analysis | Python | Pandas | NumPy | Data Visualization
 
 ## 📌 Project Overview
-
-The **Indian Job Market Analysis** project focuses on exploring and understanding employment trends in India through data analysis.
-
-The project uses job market datasets to investigate employment opportunities, job-related information, and patterns within the Indian job market.
-
-Using Python and its data analysis libraries, this project demonstrates data exploration, data manipulation, and visualization techniques to extract meaningful insights from job market data.
-
-## 🎯 Project Objectives
-
-- Analyze the Indian job market using structured datasets.
-- Explore job-related information and employment trends.
-- Perform data cleaning and preprocessing.
 - Identify patterns and relationships within the dataset.
 - Use statistical analysis to understand the data.
 - Create meaningful visualizations to communicate insights.
