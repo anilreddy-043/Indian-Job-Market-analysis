@@ -1,24 +1,5 @@
 
-### 3. Data Cleaning & Preprocessing
-- Handle missing values.
-- Check for duplicate records.
-- Correct data types where necessary.
-- Prepare datasets for further analysis.
-
-### 4. Exploratory Data Analysis (EDA)
-- Explore job market patterns.
-- Perform data grouping and filtering.
-- Analyze numerical and categorical variables.
-- Identify meaningful trends and relationships.
-
-### 5. Data Visualization
-- Create charts and graphs.
-- Use Matplotlib and Seaborn.
-- Present analytical findings through visualizations.
-
-## 📈 Key Learning Outcomes
-
-Through this project, I gained practical experience in:
+### 3. Data Cleaning & Preproce
 
 - Working with real-world structured datasets.
 - Data cleaning and preprocessing.
