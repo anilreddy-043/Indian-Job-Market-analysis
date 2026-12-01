@@ -27,35 +27,9 @@ Run the cells sequentially to explore the analysis.
 
 ## 🚀 Future Improvements
 
-- Build an interactive job market dashboard using Power BI.
-- Perform advanced statistical analysis.
-- Analyze salary trends and job demand.
-- Identify in-demand technical skills.
-- Explore location-based employment opportunities.
-- Develop machine learning models for job market predictions.
-
-## 👨‍💻 Author
-
-**SEELAM ANIL REDDY**
-
-Aspiring Data Scientist | Python Developer | Data Analyst
-
-🎓 B.Tech in Computer Science and Engineering
-
-🔗 **GitHub:** https://github.com/anilreddy-043
-
-🔗 **LinkedIn:** https://www.linkedin.com/in/anil-reddy-seelam/
-
-## ⭐ Support
-
-If you find this project useful:
-
-- Give this repository a ⭐ Star.
-- Fork the repository.
-- Share your feedback and suggestions.
 
 ---
-<img width="1343" height="897" alt="image" src="https://github.com/user-attachments/assets/7b19c3e8-9133-4b1f-8505-57dcd7e5ec6d" />
+
 
 
 **If you are interested in Data Science, Python, and Exploratory Data Analysis, feel free to explore my other projects!**
