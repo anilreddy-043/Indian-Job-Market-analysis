@@ -1,23 +1,4 @@
 
-| NumPy | Numerical computations |
-├── jobs_data (1).xlsx
-│
-└── README.md
-```
-
-## 🔍 Project Workflow
-
-### 1. Data Collection
-- Load the Indian job market dataset.
-- Import the available Excel and CSV files.
-- Understand the structure of the datasets.
-
-### 2. Data Understanding
-- Examine dataset dimensions.
-- Inspect column names and data types.
-- Identify missing values.
-- Understand the available information.
-
 ### 3. Data Cleaning & Preprocessing
 - Handle missing values.
 - Check for duplicate records.
