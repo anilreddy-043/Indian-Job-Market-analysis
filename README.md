@@ -1,23 +1,4 @@
 
-### 3. Data Cleaning & Preproce
-
-- Working with real-world structured datasets.
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Python programming for data analytics.
-- Data manipulation using Pandas and NumPy.
-- Data visualization using Matplotlib and Seaborn.
-- Extracting insights from datasets.
-
-## ⚙️ Installation & Setup
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/anilreddy-043/Indian-Job-Market-analysis.git
-```
-
-### Step 2: Navigate to the Project Folder
 
 ```bash
 cd Indian-Job-Market-analysis
